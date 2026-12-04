@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "key": "value",
+      "value": "VAEA10"
+    },
+    {
+      "key": "title",
+      "value": "VAEA"
+    },
+    {
+      "key": "size",
+      "value": "5x10m"
+    },
+    {
+      "key": "solar",
+      "value": "15.8 kWp"
+    },
+    {
+      "key": "space",
+      "value": "4"
+    },
+    {
+      "key": "type",
+      "value": "Flat"
+    }
+  ]
+}
