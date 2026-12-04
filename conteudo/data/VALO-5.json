@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "key": "value",
+      "value": "VALO5"
+    },
+    {
+      "key": "title",
+      "value": "VALO"
+    },
+    {
+      "key": "size",
+      "value": "5x5m"
+    },
+    {
+      "key": "solar",
+      "value": "18.5 kWp"
+    },
+    {
+      "key": "space",
+      "value": "2"
+    },
+    {
+      "key": "type",
+      "value": "Roof + Facade"
+    }
+  ]
+}
