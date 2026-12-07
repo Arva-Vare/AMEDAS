@@ -23,6 +23,10 @@
     {
       "key": "type",
       "value": "Roof + Facade"
+    },
+    {
+      "key": "solar_modules",
+      "value": "72"
     }
   ]
 }
